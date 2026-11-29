@@ -14,7 +14,7 @@ public class TestLSDemo4 {
 			System.out.println("Invalid age : ");
 		} else if (age >= 0 && age <= 5) {
 			System.out.println("You are kid !!");
-		} else if (age > 5 && age <= 12) {
+		} else if (age >= 6 && age <= 12) {
 			System.out.println("You are Children!!");
 		} else if (age >= 13 && age <= 19) {
 			System.out.println("You are Teen age!!");
