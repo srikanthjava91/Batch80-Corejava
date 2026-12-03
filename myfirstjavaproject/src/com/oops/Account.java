@@ -1,5 +1,8 @@
 package com.oops;
 
+//POJO : Plain Old Java Object 
+//DTO : Data Transfer Object
+//Data Model 
 public class Account {
 
 	private int accountId;
@@ -25,7 +28,7 @@ public class Account {
 	public void setBalance(double balance) {
 		if (balance > 0) {
 			this.balance = balance;
-		}else {
+		} else {
 			System.out.println("invalid Amount !!");
 		}
 	}
