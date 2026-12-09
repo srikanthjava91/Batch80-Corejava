@@ -2,29 +2,37 @@ package com.oops.inheritance;
 
 import java.util.Scanner;
 
-public class LoanImpl {
+public class LoanImpl implements Loan {
 
 	static Scanner sc = new Scanner(System.in);
 
-	double getCustomerSalary() {
+	String hello() {
+		return "Hello Loan IMPL";
+	}
+
+	@Override
+	public double getCustomerSalary() {
 		System.out.println("Enter your salary : ");
 		double salary = sc.nextDouble();
 		return salary;
 	}
 
-	int getCustomerAge() {
+	@Override
+	public int getCustomerAge() {
 		System.out.println("Enter your age : ");
 		int age = sc.nextInt();
 		return age;
 	}
 
-	int getCibiScore() {
+	@Override
+	public int getCibiScore() {
 		System.out.println("Enter your cibil : ");
 		int cibil = sc.nextInt();
 		return cibil;
 	}
 
-	double getROI() {
+	@Override
+	public double getROI() {
 		System.out.println("Validating Cibil ");
 		double roi = 14.0;
 
@@ -50,7 +58,8 @@ public class LoanImpl {
 
 	}
 
-	boolean validateAadhar() {
+	@Override
+	public boolean validateAadhar() {
 		System.out.println("Enter your aadhar ");
 		String aadhar = sc.next();
 		boolean isValid = aadhar.matches("[2-9]{1}[0-9]{11}");
@@ -58,14 +67,16 @@ public class LoanImpl {
 	}
 
 	// abcde1234h
-	boolean validatePan() {
+	@Override
+	public boolean validatePan() {
 		System.out.println("Ënter you PAN Deatils : ");
 		String pan = sc.next();
 		boolean isValid = pan.matches("[A-Z/a-z]{5}[0-9]{4}[A-Z/a-z]");
 		return isValid;
 	}
 
-	boolean validatePhone() {
+	@Override
+	public boolean validatePhone() {
 		System.out.println("Enter phone number : ");
 		String phone = sc.next();
 		boolean isValid = phone.matches("[6-9]{1}[0-9]{9}");
