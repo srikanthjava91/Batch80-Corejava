@@ -2,11 +2,16 @@ package com.oops.inheritance;
 
 import java.util.Scanner;
 
+//Parent class 
 public class LoanImpl implements Loan {
 
 	static Scanner sc = new Scanner(System.in);
 
-	String hello() {
+	protected Number getRBILoanROI() {
+		return 6.0;
+	}
+
+	private String hello() {
 		return "Hello Loan IMPL";
 	}
 

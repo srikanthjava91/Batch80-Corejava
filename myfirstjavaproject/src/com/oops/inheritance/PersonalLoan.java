@@ -9,10 +9,10 @@ public class PersonalLoan extends LoanImpl {
 		System.out.println("Personal Loan Documents has been submitted successfully !!");
 	}
 
-	@Override
-	String hello() {
-		return "Hello Personal Loan IMPL";
-	}
+//	@Override
+//	public String hello() {
+//		return "Hello Personal Loan IMPL";
+//	}
 
 	public static void main(String[] args) {
 		System.out.println("Welcome to Vcube Personal Loan Banking ");
@@ -28,7 +28,7 @@ public class PersonalLoan extends LoanImpl {
 		///In Java, Down-casting is not possible !!
 		///
 
-//		PersonalLoan p1 = (PersonalLoan) new LoanImpl();//
+		PersonalLoan p1 = (PersonalLoan) new LoanImpl();//Type mismatch: cannot convert from LoanImpl to PersonalLoan
 
 //		Loan l2 = new LoanImpl();//UpCasting 
 //		Object obj = new LoanImpl();
@@ -44,12 +44,13 @@ public class PersonalLoan extends LoanImpl {
 		///What is Up-casting : 
 		///Storing child Object into Parent Reference.
 		///
-		///Can we store Child Object into Parent Reference ..? 
+		///Can we store Child Object into Parent Reference ..? YES!!
 		///
-		///With this up-casting, we will achieve abstraction..!! 
-		///we will hide child class functionalities and refer the parent class or interface. 
+		///With this up-casting, we can achieve abstraction..!! 
+		///we can hide child class functionalities and refer the parent class or interface.
+		///but execution can happen for child class functionalities.
 		LoanImpl l1 = new PersonalLoan();
-		System.out.println(l1.hello());
+//		System.out.println(l1.hello());
 
 //		l1.personlaLoanDocInfo();//CE 
 
