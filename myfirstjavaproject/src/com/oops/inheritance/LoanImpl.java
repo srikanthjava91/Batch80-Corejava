@@ -1,5 +1,8 @@
 package com.oops.inheritance;
 
+import java.io.IOError;
+import java.io.IOException;
+import java.sql.SQLException;
 import java.util.Scanner;
 
 //Parent class 
@@ -7,7 +10,7 @@ public class LoanImpl implements Loan {
 
 	static Scanner sc = new Scanner(System.in);
 
-	protected Number getRBILoanROI() {
+	protected Number getRBILoanROI() throws SQLException{
 		return 6.0;
 	}
 

@@ -1,5 +1,7 @@
 package com.oops.inheritance;
 
+import java.sql.SQLException;
+
 //Child class 
 public class HomeLoan extends LoanImpl {
 
@@ -45,12 +47,39 @@ public class HomeLoan extends LoanImpl {
 /// but, If we use @Override annotation, we will get CE.
 ///
 /// Rule 5 : static methods we cannot override 
+///			Because, static methods can load whenever the class loads, 
+///			but overriding is depending on Object creation.
+///			static methods can call by using class name but not object.
 ///
+///	Note : keeping same static method in child class will consider as method hiding. 
+///			
+///	
 ///Rule 6 : final methods we cannot override 
+///		  - the keyword final have such capability to stop overriding.
+///			final we can use for variables, methods & class 
+///		Note : 
+///		If the class is final, all methods inside that class are also final
+///		If the class is final, all variables inside that class are not final.
+///
 ///
 ///Rule 7 : abstract methods must override.
+///			abstract methods are available either in interface or abstract class, 
+///			Whenever the child implements interface or 
+///								extends abstract class 
+///			the child class must override the abstract methods for implementation, because, 
+///			abstract methods does not provide any implementations.
+///
+///			- if the child class have one more child class, 
+///				which is abstract class can override normal methods as abstract methods. 
+///
 ///
 ///Rule 8 : EXception Related 
+///			If the Parent class method throws any Exception, the child class no need to throws any Exception 
+///			But, If the child class throws any Exception , then  the Parent must need to throw the Same Exception 
+///or its Parent Exception 
+///
+///
+///
 
 	private String hello() {
 		return "Hello Home Loan IMPL";
@@ -58,11 +87,11 @@ public class HomeLoan extends LoanImpl {
 
 //	Cannot reduce the visibility of the inherited method from LoanImpl
 	@Override
-	protected Double getRBILoanROI() {
+	protected Double getRBILoanROI() throws SQLException{
 		return 8.0;
 	}
 
-	public static void main(String[] args) {
+	public static void main(String[] args) throws SQLException {
 		System.out.println("Welcome to Vcube Home Loan banking !!");
 
 		HomeLoan hl = new HomeLoan();
