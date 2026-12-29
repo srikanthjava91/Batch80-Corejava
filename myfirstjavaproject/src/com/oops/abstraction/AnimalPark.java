@@ -13,17 +13,29 @@ public class AnimalPark {
 		d.walk();
 		d.sound();
 		d.eat();
+		d.jump();
+		d.sleep();
+		///This static method of interface Animal can only be accessed as Animal.breath
+//		d.breath();CE 
+		Animal.breath();
 		
 		System.out.println("*************Cat Object info **********");
 		Animal c = new Cat();
 		c.walk();
 		c.eat();
 		c.sound();
+		c.jump();
+		c.sleep();
+		Animal.breath();
+		
 		System.out.println("*************Monkey Object info **********");
 		Animal m = new Monkey();
 		m.eat();
 		m.sound();
 		m.walk();
+		m.jump();
+		m.sleep();
+		Animal.breath();
 		
 		//Anonymous class implements Animal 
 		Animal a1 = new Animal() {
@@ -41,6 +53,12 @@ public class AnimalPark {
 			@Override
 			public void walk() {
 				System.out.println("dsvdfkjvhbdfkj");
+			}
+
+			@Override
+			public void run() {
+				// TODO Auto-generated method stub
+				
 			}
 			
 		};

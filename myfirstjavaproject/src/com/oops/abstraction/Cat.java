@@ -18,4 +18,10 @@ public class Cat implements Animal {
 		System.out.println("Cat can walk like a cat walk !!");
 	}
 
+	@Override
+	public void run() {
+		// TODO Auto-generated method stub
+		
+	}
+
 }

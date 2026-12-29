@@ -20,4 +20,17 @@ public class Monkey implements Animal {
 
 	}
 
+	/// Default methods are allowed only in interfaces.
+	/// While overriding we should should not use default keyword
+	@Override
+	public void jump() {
+		System.out.println("Monkeys can jump higher than any animals !!");
+	}
+
+	@Override
+	public void run() {
+		// TODO Auto-generated method stub
+
+	}
+
 }
